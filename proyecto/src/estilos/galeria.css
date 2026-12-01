@@ -1,0 +1,27 @@
+.grilla-imagenes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.item-galeria {
+  border: 2px solid #145a32;
+  border-radius: 8px;
+  padding: 8px;
+  background-color: #fffdf7;
+  text-align: center;
+}
+
+.item-galeria img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.item-galeria p {
+  margin: 8px 0 0 0;
+  font-weight: bold;
+  color: #b30000;
+}
